@@ -1,0 +1,41 @@
+# MIT License
+
+Copyright (c) 2024 Rockfall Detection System
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Disclaimer for Safety-Critical Applications
+
+This software is designed for geological monitoring and analysis purposes. While every effort has been made to ensure accuracy and reliability, this system should not be used as the sole basis for safety-critical decisions without proper validation, testing, and human oversight.
+
+Users are strongly advised to:
+
+1. **Validate Results**: Always verify predictions and alerts through additional methods and expert analysis
+2. **Regular Calibration**: Ensure machine learning models are regularly updated and recalibrated with current data
+3. **Professional Oversight**: Maintain qualified geological and safety personnel oversight
+4. **Backup Systems**: Implement redundant monitoring and alert systems
+5. **Testing Environment**: Thoroughly test the system in non-critical environments before production deployment
+6. **Data Quality**: Ensure input data quality and sensor accuracy for reliable predictions
+7. **Regular Maintenance**: Keep all components updated and properly maintained
+
+The developers and contributors of this software assume no responsibility for decisions made based solely on the output of this system. Users accept full responsibility for proper implementation, validation, and use of this software in their specific applications.
+
+For critical safety applications, professional consultation and additional monitoring systems are strongly recommended.
